@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-13T01:05:01+00:00",
+  "updated": "2026-12-13T14:24:15+00:00",
   "source": "Bureau of Meteorology anonymous FTP",
   "count": 60,
   "warnings": [
     {
       "id": "IDD10150",
       "level": "watch",
-      "hazard": "storm",
+      "hazard": "other",
       "title": "For latest warnings go to www.bom.gov.au, subscribe to RSS feeds, call 1300 659 210* or listen for warnings on relevant TV and radio broadca",
-      "text": "Partly cloudy. Medium chance of showers, becoming less likely in the evening. The chance of a thunderstorm in the afternoon and evening. Light winds.",
-      "issued": "2026-12-13T00:42:02Z",
+      "text": "For latest warnings go to www.bom.gov.au, subscribe to RSS feeds, call 1300 659 210* or listen for warnings on relevant TV and radio broadcasts.",
+      "issued": "2026-12-13T10:48:59Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -17,8 +17,8 @@
       "level": "watch",
       "hazard": "storm",
       "title": "For latest warnings go to www.bom.gov.au, subscribe to RSS feeds, call 1300 659 210* or listen for warnings on relevant TV and radio broadca",
-      "text": "Partly cloudy. Medium chance of showers in the afternoon and evening. A thunderstorm likely in the afternoon and evening. Winds southeast to southwesterly 15 to 20 km/h tending northeast to southeasterly during the day then tending north to northwesterly during the afternoon.",
-      "issued": "2026-12-13T00:41:24Z",
+      "text": "Partly cloudy. Medium chance of showers in the afternoon and evening. The chance of a thunderstorm in the afternoon and evening. Light winds becoming south to southeasterly 15 to 20 km/h in the morning then becoming light in the middle of the day.",
+      "issued": "2026-12-13T10:48:10Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -26,8 +26,8 @@
       "level": "watch",
       "hazard": "storm",
       "title": "For latest warnings go to www.bom.gov.au, subscribe to RSS feeds, call 1300 659 210* or listen for warnings on relevant TV and radio broadca",
-      "text": "Partly cloudy. High chance of showers, most likely in the afternoon and evening. A thunderstorm likely. Light winds becoming north to northeasterly 15 to 20 km/h during the afternoon then becoming light during the evening.",
-      "issued": "2026-12-13T00:42:07Z",
+      "text": "Partly cloudy. High chance of showers, most likely later in the day. The chance of a thunderstorm. Light winds becoming northerly 15 to 20 km/h during the day.",
+      "issued": "2026-12-13T10:48:54Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -35,8 +35,8 @@
       "level": "watch",
       "hazard": "storm",
       "title": "For latest warnings go to www.bom.gov.au, subscribe to RSS feeds, call 1300 659 210* or listen for warnings on relevant TV and radio broadca",
-      "text": "Partly cloudy. High chance of showers, most likely in the afternoon and evening. A thunderstorm likely in the afternoon and evening. Light winds.",
-      "issued": "2026-12-13T00:42:12Z",
+      "text": "Partly cloudy. High chance of showers, most likely in the late morning and afternoon. A thunderstorm likely in the afternoon and evening. Light winds.",
+      "issued": "2026-12-13T10:49:04Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -44,8 +44,8 @@
       "level": "watch",
       "hazard": "flood",
       "title": "For latest warnings go to www.bom.gov.au, subscribe to RSS feeds, call 1300 659 210* or listen for warnings on relevant TV and radio broadca",
-      "text": "Partly cloudy. Medium chance of showers. The chance of a thunderstorm, possibly severe with heavy rain which may lead to flash flooding. Light winds becoming east to northeasterly 15 to 20 km/h during the day then shifting south to southwesterly during the afternoon.",
-      "issued": "2026-12-13T00:42:17Z",
+      "text": "Partly cloudy. Medium chance of showers. The chance of a thunderstorm, possibly severe with damaging winds and heavy rain which may lead to flash flooding. Light winds becoming north to northeasterly 15 to 20 km/h in the middle of the day then becoming light in the late afternoon.",
+      "issued": "2026-12-13T10:49:09Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -53,8 +53,8 @@
       "level": "watch",
       "hazard": "storm",
       "title": "For latest warnings go to www.bom.gov.au, subscribe to RSS feeds, call 1300 659 210* or listen for warnings on relevant TV and radio broadca",
-      "text": "Partly cloudy. High chance of showers, most likely in the morning and afternoon. The chance of a thunderstorm in the morning and afternoon. Light winds becoming easterly 15 to 25 km/h during the morning then becoming light during the evening.",
-      "issued": "2026-12-13T00:41:37Z",
+      "text": "Partly cloudy. Very high chance of showers, most likely in the morning and afternoon. The chance of a thunderstorm in the morning and afternoon. Light winds becoming easterly 15 to 20 km/h during the morning then becoming light during the evening.",
+      "issued": "2026-12-13T10:48:50Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -62,8 +62,8 @@
       "level": "watch",
       "hazard": "storm",
       "title": "For latest warnings go to www.bom.gov.au, subscribe to RSS feeds, call 1300 659 210* or listen for warnings on relevant TV and radio broadca",
-      "text": "Partly cloudy. Medium chance of showers, most likely in the late afternoon and evening. The chance of a thunderstorm in the late afternoon and evening. Light winds.",
-      "issued": "2026-12-13T00:41:57Z",
+      "text": "Mostly sunny morning. Medium chance of showers, most likely in the afternoon and evening. The chance of a thunderstorm in the late afternoon and evening. Light winds.",
+      "issued": "2026-12-13T10:48:46Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -71,8 +71,8 @@
       "level": "watch",
       "hazard": "flood",
       "title": "For latest warnings go to www.bom.gov.au, subscribe to RSS feeds, call 1300 659 210* or listen for warnings on relevant TV and radio broadca",
-      "text": "Partly cloudy. Medium chance of showers. The chance of a thunderstorm, possibly severe with heavy rain which may lead to flash flooding. Light winds becoming east to northeasterly 15 to 20 km/h during the day then tending southeast to southwesterly during the afternoon.",
-      "issued": "2026-12-13T00:41:45Z",
+      "text": "Partly cloudy. Medium chance of showers, most likely in the evening. The chance of a thunderstorm, possibly severe with damaging winds and heavy rain which may lead to flash flooding. Light winds becoming northerly 15 to 20 km/h in the early afternoon then becoming light in the late afternoon.",
+      "issued": "2026-12-13T10:48:42Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -80,8 +80,8 @@
       "level": "watch",
       "hazard": "storm",
       "title": "For latest warnings go to www.bom.gov.au, subscribe to RSS feeds, call 1300 659 210* or listen for warnings on relevant TV and radio broadca",
-      "text": "Partly cloudy. High chance of showers, most likely in the afternoon. A thunderstorm likely in the afternoon and evening. Light winds becoming northeasterly 15 to 20 km/h during the afternoon then becoming light during the evening.",
-      "issued": "2026-12-13T00:41:19Z",
+      "text": "Partly cloudy. High chance of showers, most likely later in the day. The chance of a thunderstorm. Light winds becoming northerly 15 to 20 km/h during the day.",
+      "issued": "2026-12-13T10:48:33Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -89,17 +89,17 @@
       "level": "watch",
       "hazard": "storm",
       "title": "For latest warnings go to www.bom.gov.au, subscribe to RSS feeds, call 1300 659 210* or listen for warnings on relevant TV and radio broadca",
-      "text": "Partly cloudy. Medium chance of showers, most likely in the late morning and afternoon. The chance of a thunderstorm in the afternoon and evening. Light winds.",
-      "issued": "2026-12-13T00:41:14Z",
+      "text": "Partly cloudy. High chance of showers, most likely in the morning and afternoon. The chance of a thunderstorm in the afternoon and evening. Light winds.",
+      "issued": "2026-12-13T10:48:24Z",
       "source": "Bureau of Meteorology"
     },
     {
       "id": "IDD10204",
       "level": "watch",
-      "hazard": "other",
+      "hazard": "storm",
       "title": "For latest warnings go to www.bom.gov.au, subscribe to RSS feeds, call 1300 659 210* or listen for warnings on relevant TV and radio broadca",
-      "text": "For latest warnings go to www.bom.gov.au, subscribe to RSS feeds, call 1300 659 210* or listen for warnings on relevant TV and radio broadcasts.",
-      "issued": "2026-12-13T00:41:07Z",
+      "text": "Partly cloudy. High chance of showers, most likely in the morning and afternoon. A thunderstorm likely in the morning and afternoon. Light winds.",
+      "issued": "2026-12-13T10:48:15Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -107,8 +107,8 @@
       "level": "watch",
       "hazard": "storm",
       "title": "For latest warnings go to www.bom.gov.au, subscribe to RSS feeds, call 1300 659 210* or listen for warnings on relevant TV and radio broadca",
-      "text": "Partly cloudy. High chance of showers, most likely in the late morning and afternoon. The chance of a thunderstorm in the afternoon and evening. Light winds becoming northerly 15 to 20 km/h in the early afternoon then becoming light in the late afternoon.",
-      "issued": "2026-12-13T00:40:58Z",
+      "text": "Partly cloudy. High chance of showers, most likely in the afternoon and evening. A thunderstorm likely in the afternoon and evening. Light winds becoming northeasterly 15 to 20 km/h in the middle of the day then becoming light in the late afternoon.",
+      "issued": "2026-12-13T10:48:20Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -116,8 +116,8 @@
       "level": "watch",
       "hazard": "storm",
       "title": "For latest warnings go to www.bom.gov.au, subscribe to RSS feeds, call 1300 659 210* or listen for warnings on relevant TV and radio broadca",
-      "text": "Partly cloudy. Medium chance of showers, becoming less likely in the evening. The chance of a thunderstorm in the afternoon and evening. Light winds.",
-      "issued": "2026-12-13T00:40:53Z",
+      "text": "Partly cloudy. High chance of showers, most likely in the late morning and afternoon. A thunderstorm likely in the afternoon and evening. Light winds.",
+      "issued": "2026-12-13T10:48:28Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -125,8 +125,8 @@
       "level": "watch",
       "hazard": "storm",
       "title": "For latest warnings go to www.bom.gov.au, subscribe to RSS feeds, call 1300 659 210* or listen for warnings on relevant TV and radio broadca",
-      "text": "Partly cloudy. High chance of showers, most likely in the afternoon and evening. A thunderstorm likely in the afternoon and evening. Light winds becoming southeasterly 15 to 20 km/h in the middle of the day then becoming light in the early afternoon.",
-      "issued": "2026-12-13T00:41:52Z",
+      "text": "Partly cloudy. High chance of showers, most likely in the late morning and afternoon. A thunderstorm likely in the afternoon and evening. Light winds becoming southeasterly 15 to 20 km/h in the middle of the day then becoming light in the early afternoon.",
+      "issued": "2026-12-13T10:48:37Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -135,7 +135,7 @@
       "hazard": "heat",
       "title": "Severe Heatwave Warning for the Tiwi, Arnhem and Simpson Districts.",
       "text": "Severe Heatwave Warning for the Tiwi, Arnhem and Simpson Districts.",
-      "issued": "2026-12-12T03:51:35Z",
+      "issued": "2026-12-13T03:24:49Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -143,8 +143,8 @@
       "level": "watch",
       "hazard": "heat",
       "title": "Heatwave warning",
-      "text": "iVBORw0KGgoAAAANSUhEUgAAAqgAAAPBCAIAAAC9Vs8tAAAACXBIWXMAAAsTAAALEwEAmpwYAAAgAElEQVR4AezdBbhVVdoH8EOHiNidYwx2K7bYivnZgt01dgd2jR3YOmOgztiFnZiIOAbmqNiIHUh/P1zOZnvOvZdzL7fvex6f6zprr73ivw/7/9Z6V2GFFVYoxCcQCAQCgUAgEAgEWgACSy21VCvLnDBhQgtYbCwxEAgEAoFAoKkisMEGG0wzzTS33HJLU11Ao5l3Kx+TCeJvNE8kJhIIBAKBQCAQCNQhAni/dR12H10HAoFAI...",
-      "issued": "2026-12-12T03:51:35Z",
+      "text": "iVBORw0KGgoAAAANSUhEUgAAAqgAAAPBCAIAAAC9Vs8tAAAACXBIWXMAAAsTAAALEwEAmpwYAAAgAElEQVR4AezdBZyVVfoH8EtLqpi4di7YgYqFomsHun9zsTvX7sBkbV27uztYsUHFFnENzFURC7ED6f8Xj75c750Z7gwzw52Z5378jO8978nfe3l/T53n5FZaaaVcfAKBQCAQCAQCgUCgCSCw7LLLNrPMSZMmNYHFxhIDgUAgEAgEGioCG2ywwYwzznjrrbc21AWUzbyb+ZhMEH/ZPJGYSCAQCAQCgUAgUIcI4P3mddh9dB0IB...",
+      "issued": "2026-12-13T03:24:49Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -153,16 +153,16 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-12T17:00:00Z",
+      "issued": "2026-12-13T05:30:00Z",
       "source": "Bureau of Meteorology"
     },
     {
       "id": "IDD10111",
       "level": "advice",
       "hazard": "storm",
-      "title": "A trough lies across central and southern districts, shifting east and broadening from the weekend. A ridge begins building in the far south",
-      "text": "A medium to high chance of showers and thunderstorms, decreasing to a slight to medium chance in the Barkly and eastern Simpson Districts. Very hot in the northern Carpentaria, southeast Barkly and eastern Simpson Districts. Light to moderate northwest to northeasterly winds, tending northwest to southwesterly in...",
-      "issued": "2026-12-12T17:00:00Z",
+      "title": "A broad trough extends over much of the Territory, slowly drifting to the southeast.",
+      "text": "A medium to high chance of showers and thunderstorms. Possible heavy rainfall and damaging wind gusts with thunderstorms over the Tanami and Lasseter Districts. Very hot in the southeast Barkly and eastern Simpson Districts. Light to moderate northwest to northeasterly winds, tending southeast to southwesterly in...",
+      "issued": "2026-12-13T05:30:00Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -171,16 +171,16 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-13T00:39:53Z",
+      "issued": "2026-12-13T11:00:00Z",
       "source": "Bureau of Meteorology"
     },
     {
       "id": "IDD10112",
       "level": "advice",
       "hazard": "other",
-      "title": "A weak pressure gradient lies over the northern waters, with a northwest to northwesterly flow. A ridge to the southeast strengthens from to",
-      "text": "A weak pressure gradient lies over the northern waters, with a northwest to northwesterly flow. A ridge to the southeast strengthens from today, bringing increased east to northeasterly flow about the Gulf of Carpentaria.",
-      "issued": "2026-12-13T00:39:53Z",
+      "title": "A weak pressure gradient lies over the northern and western waters, with a ridge to the southeast bringing east to northeasterly flow to the",
+      "text": "* Calls to 1300 number cost around 27.5c inc. GST, higher from mobiles or public phones. Marine forecasts are also available on VHF and HF radio. View the radio schedule on www.bom.gov.au/marine",
+      "issued": "2026-12-13T11:00:00Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -189,7 +189,7 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-13T00:42:02Z",
+      "issued": "2026-12-13T10:48:59Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -198,7 +198,7 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-13T00:41:24Z",
+      "issued": "2026-12-13T10:48:10Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -207,7 +207,7 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-13T00:42:07Z",
+      "issued": "2026-12-13T10:48:54Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -216,7 +216,7 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-13T00:42:12Z",
+      "issued": "2026-12-13T10:49:04Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -225,7 +225,7 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-13T00:42:17Z",
+      "issued": "2026-12-13T10:49:09Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -234,16 +234,16 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-13T00:40:31Z",
+      "issued": "2026-12-13T10:47:07Z",
       "source": "Bureau of Meteorology"
     },
     {
       "id": "IDD10198",
       "level": "advice",
       "hazard": "flood",
-      "title": "Partly cloudy. Medium chance of showers, becoming less likely in the evening. The chance of a thunderstorm in the afternoon and evening. Lig",
-      "text": "Partly cloudy. Medium chance of showers. The chance of a thunderstorm, possibly severe with heavy rain which may lead to flash flooding. Light winds becoming east to northeasterly 15 to 20 km/h during the day then shifting south to southwesterly during the afternoon.",
-      "issued": "2026-12-13T00:40:31Z",
+      "title": "Partly cloudy. Slight chance of a shower. The chance of a thunderstorm. Light winds.",
+      "text": "Partly cloudy. Medium chance of showers. The chance of a thunderstorm, possibly severe with damaging winds and heavy rain which may lead to flash flooding. Light winds becoming north to northeasterly 15 to 20 km/h in the middle of the day then becoming light in the late afternoon.",
+      "issued": "2026-12-13T10:47:07Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -252,7 +252,7 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-13T00:41:37Z",
+      "issued": "2026-12-13T10:48:50Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -261,7 +261,7 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-13T00:41:57Z",
+      "issued": "2026-12-13T10:48:46Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -270,7 +270,7 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-13T00:41:45Z",
+      "issued": "2026-12-13T10:48:42Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -279,7 +279,7 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-13T00:41:19Z",
+      "issued": "2026-12-13T10:48:33Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -288,7 +288,7 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-13T00:41:14Z",
+      "issued": "2026-12-13T10:48:24Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -297,7 +297,7 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-13T00:41:07Z",
+      "issued": "2026-12-13T10:48:15Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -306,7 +306,7 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-13T00:40:58Z",
+      "issued": "2026-12-13T10:48:20Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -315,7 +315,7 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-13T00:40:53Z",
+      "issued": "2026-12-13T10:48:28Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -324,16 +324,16 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-13T00:40:12Z",
+      "issued": "2026-12-13T10:46:57Z",
       "source": "Bureau of Meteorology"
     },
     {
       "id": "IDD10207",
       "level": "advice",
       "hazard": "storm",
-      "title": "Shower or two. Possible storm.",
+      "title": "Possible storm.",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-13T00:40:12Z",
+      "issued": "2026-12-13T10:46:57Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -342,16 +342,16 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-13T00:42:35Z",
+      "issued": "2026-12-13T10:49:13Z",
       "source": "Bureau of Meteorology"
     },
     {
       "id": "IDD10208",
       "level": "advice",
-      "hazard": "storm",
-      "title": "Partly cloudy. Medium chance of showers, becoming less likely in the evening. The chance of a thunderstorm in the afternoon and evening. Win",
-      "text": "Partly cloudy. Medium chance of showers in the afternoon and evening. A thunderstorm likely in the afternoon and evening. Winds southeast to southwesterly 15 to 20 km/h tending northeast to southeasterly during the day then tending north to northwesterly during the afternoon.",
-      "issued": "2026-12-13T00:42:35Z",
+      "hazard": "flood",
+      "title": "Partly cloudy. Slight chance of a shower. Light winds.",
+      "text": "Partly cloudy. Medium chance of showers, most likely in the evening. The chance of a thunderstorm, possibly severe with damaging winds and heavy rain which may lead to flash flooding. Light winds becoming northerly 15 to 20 km/h in the early afternoon then becoming light in the late afternoon.",
+      "issued": "2026-12-13T10:49:13Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -360,7 +360,7 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-13T00:41:52Z",
+      "issued": "2026-12-13T10:48:37Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -369,16 +369,16 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-12T20:00:00Z",
+      "issued": "2026-12-13T06:30:00Z",
       "source": "Bureau of Meteorology"
     },
     {
       "id": "IDD10721",
       "level": "advice",
       "hazard": "storm",
-      "title": "A medium to high chance of showers and thunderstorms, decreasing to a slight to medium chance in the Barkly and eastern Simpson Districts. V",
-      "text": "A medium to high chance of showers and thunderstorms, decreasing to a slight to medium chance in the Barkly and eastern Simpson Districts. Very hot in the northern Carpentaria, eastern Barkly and eastern Simpson Districts. Light to moderate northwest to northeasterly winds, tending northwest to southwesterly in the...",
-      "issued": "2026-12-12T20:00:00Z",
+      "title": "A medium to high chance of showers and thunderstorms. Possible heavy rainfall and damaging wind gusts with thunderstorms over the Tanami and",
+      "text": "A medium to high chance of showers and thunderstorms. Possible heavy rainfall and damaging wind gusts with thunderstorms over the Tanami and Lasseter Districts. Very hot in the southeast Barkly and eastern Simpson Districts. Light to moderate northwest to northeasterly winds, tending southeast to southwesterly in...",
+      "issued": "2026-12-13T06:30:00Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -387,7 +387,7 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-12T19:30:00Z",
+      "issued": "2026-12-13T06:30:00Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -396,7 +396,7 @@
       "hazard": "fire",
       "title": "F",
       "text": "Note: On occasion Fire Danger Ratings may not adhere to FBI thresholds above due to agency discretion in setting FDRs.",
-      "issued": "2026-12-12T19:30:00Z",
+      "issued": "2026-12-13T06:30:00Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -405,16 +405,16 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-13T00:40:17Z",
+      "issued": "2026-12-13T11:00:00Z",
       "source": "Bureau of Meteorology"
     },
     {
       "id": "IDD11030",
       "level": "advice",
       "hazard": "other",
-      "title": "A weak pressure gradient lies over the northern waters, with a northwest to northwesterly flow. A ridge to the southeast strengthens from to",
-      "text": "A weak pressure gradient lies over the northern waters, with a northwest to northwesterly flow. A ridge to the southeast strengthens from today, bringing increased east to northeasterly flow about the Gulf of Carpentaria.",
-      "issued": "2026-12-13T00:40:17Z",
+      "title": "A weak pressure gradient lies over the northern and western waters, with a ridge to the southeast bringing east to northeasterly flow to the",
+      "text": "* Calls to 1300 number cost around 27.5c inc. GST, higher from mobiles or public phones. Marine forecasts are also available on VHF and HF radio. View the radio schedule on www.bom.gov.au/marine",
+      "issued": "2026-12-13T11:00:00Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -423,16 +423,16 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-13T00:40:32Z",
+      "issued": "2026-12-13T11:00:00Z",
       "source": "Bureau of Meteorology"
     },
     {
       "id": "IDD11032",
       "level": "advice",
       "hazard": "other",
-      "title": "A weak pressure gradient lies over the northern waters, with a northwest to northwesterly flow. A ridge to the southeast strengthens from to",
-      "text": "A weak pressure gradient lies over the northern waters, with a northwest to northwesterly flow. A ridge to the southeast strengthens from today, bringing increased east to northeasterly flow about the Gulf of Carpentaria.",
-      "issued": "2026-12-13T00:40:32Z",
+      "title": "A weak pressure gradient lies over the northern and western waters, with a ridge to the southeast bringing east to northeasterly flow to the",
+      "text": "* Calls to 1300 number cost around 27.5c inc. GST, higher from mobiles or public phones. Marine forecasts are also available on VHF and HF radio. View the radio schedule on www.bom.gov.au/marine",
+      "issued": "2026-12-13T11:00:00Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -441,16 +441,16 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-13T00:40:44Z",
+      "issued": "2026-12-13T11:00:00Z",
       "source": "Bureau of Meteorology"
     },
     {
       "id": "IDD11033",
       "level": "advice",
       "hazard": "other",
-      "title": "A weak pressure gradient lies over the northern waters, with a northwest to northwesterly flow. A ridge to the southeast strengthens from to",
-      "text": "A weak pressure gradient lies over the northern waters, with a northwest to northwesterly flow. A ridge to the southeast strengthens from today, bringing increased east to northeasterly flow about the Gulf of Carpentaria.",
-      "issued": "2026-12-13T00:40:44Z",
+      "title": "A weak pressure gradient lies over the northern and western waters, with a ridge to the southeast bringing east to northeasterly flow to the",
+      "text": "* Calls to 1300 number cost around 27.5c inc. GST, higher from mobiles or public phones. Marine forecasts are also available on VHF and HF radio. View the radio schedule on www.bom.gov.au/marine",
+      "issued": "2026-12-13T11:00:00Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -459,16 +459,16 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-13T00:40:26Z",
+      "issued": "2026-12-13T11:00:00Z",
       "source": "Bureau of Meteorology"
     },
     {
       "id": "IDD11034",
       "level": "advice",
       "hazard": "other",
-      "title": "A weak pressure gradient lies over the northern waters, with a northwest to northwesterly flow. A ridge to the southeast strengthens from to",
-      "text": "A weak pressure gradient lies over the northern waters, with a northwest to northwesterly flow. A ridge to the southeast strengthens from today, bringing increased east to northeasterly flow about the Gulf of Carpentaria.",
-      "issued": "2026-12-13T00:40:26Z",
+      "title": "A weak pressure gradient lies over the northern and western waters, with a ridge to the southeast bringing east to northeasterly flow to the",
+      "text": "* Calls to 1300 number cost around 27.5c inc. GST, higher from mobiles or public phones. Marine forecasts are also available on VHF and HF radio. View the radio schedule on www.bom.gov.au/marine",
+      "issued": "2026-12-13T11:00:00Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -477,16 +477,16 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-13T00:40:22Z",
+      "issued": "2026-12-13T11:00:00Z",
       "source": "Bureau of Meteorology"
     },
     {
       "id": "IDD11035",
       "level": "advice",
       "hazard": "other",
-      "title": "A weak pressure gradient lies over the northern waters, with a northwest to northwesterly flow. A ridge to the southeast strengthens from to",
-      "text": "A weak pressure gradient lies over the northern waters, with a northwest to northwesterly flow. A ridge to the southeast strengthens from today, bringing increased east to northeasterly flow about the Gulf of Carpentaria.",
-      "issued": "2026-12-13T00:40:22Z",
+      "title": "A weak pressure gradient lies over the northern and western waters, with a ridge to the southeast bringing east to northeasterly flow to the",
+      "text": "* Calls to 1300 number cost around 27.5c inc. GST, higher from mobiles or public phones. Marine forecasts are also available on VHF and HF radio. View the radio schedule on www.bom.gov.au/marine",
+      "issued": "2026-12-13T11:00:00Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -495,16 +495,16 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-13T00:40:39Z",
+      "issued": "2026-12-13T11:00:00Z",
       "source": "Bureau of Meteorology"
     },
     {
       "id": "IDD11036",
       "level": "advice",
       "hazard": "other",
-      "title": "A weak pressure gradient lies over the northern waters, with a northwest to northwesterly flow. A ridge to the southeast strengthens from to",
-      "text": "A weak pressure gradient lies over the northern waters, with a northwest to northwesterly flow. A ridge to the southeast strengthens from today, bringing increased east to northeasterly flow about the Gulf of Carpentaria.",
-      "issued": "2026-12-13T00:40:39Z",
+      "title": "A weak pressure gradient lies over the northern and western waters, with a ridge to the southeast bringing east to northeasterly flow to the",
+      "text": "* Calls to 1300 number cost around 27.5c inc. GST, higher from mobiles or public phones. Marine forecasts are also available on VHF and HF radio. View the radio schedule on www.bom.gov.au/marine",
+      "issued": "2026-12-13T11:00:00Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -513,16 +513,16 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-13T00:40:49Z",
+      "issued": "2026-12-13T11:00:00Z",
       "source": "Bureau of Meteorology"
     },
     {
       "id": "IDD11037",
       "level": "advice",
       "hazard": "other",
-      "title": "A weak pressure gradient lies over the northern waters, with a northwest to northwesterly flow. A ridge to the southeast strengthens from to",
-      "text": "A weak pressure gradient lies over the northern waters, with a northwest to northwesterly flow. A ridge to the southeast strengthens from today, bringing increased east to northeasterly flow about the Gulf of Carpentaria.",
-      "issued": "2026-12-13T00:40:49Z",
+      "title": "A weak pressure gradient lies over the northern and western waters, with a ridge to the southeast bringing east to northeasterly flow to the",
+      "text": "* Calls to 1300 number cost around 27.5c inc. GST, higher from mobiles or public phones. Marine forecasts are also available on VHF and HF radio. View the radio schedule on www.bom.gov.au/marine",
+      "issued": "2026-12-13T11:00:00Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -530,7 +530,7 @@
       "level": "advice",
       "hazard": "heat",
       "title": "IDD21013.cap",
-      "text": "Maximum temperatures in the low to mid forties over the Simpson district, with overnight minimum temperatures in the high twenties to near thirty. In the Tiwi and Arnhem districts expect maximums in the high thirties to near forty and overnight minimums temperatures in the mid to high twenties. Severe heatwave...",
+      "text": "Maximum temperatures in the low to mid forties over the Simpson district, with overnight minimum temperatures in the high twenties to near thirty. In the Tiwi and Arnhem districts expect maximums in the high thirties to near forty and overnight minimums temperatures in the mid twenties. Severe heatwave conditions...",
       "issued": "",
       "source": "Bureau of Meteorology"
     },
@@ -540,7 +540,7 @@
       "hazard": "other",
       "title": "O",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-13T01:01:03+00:00",
+      "issued": "2026-12-13T14:21:02+00:00",
       "source": "Bureau of Meteorology"
     }
   ]
