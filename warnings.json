@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T19:02:02+00:00",
+  "updated": "2026-12-18T22:44:00+00:00",
   "source": "Bureau of Meteorology anonymous FTP",
   "count": 60,
   "warnings": [
@@ -369,7 +369,7 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-18T06:30:00Z",
+      "issued": "2026-12-18T20:00:00Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -378,7 +378,7 @@
       "hazard": "storm",
       "title": "Mostly sunny in the Simpson and southeast Lasseter Districts. A medium to high chance of showers and thunderstorms elsewhere. Possible heavy",
       "text": "Mostly sunny in the Simpson and southeast Lasseter Districts. A medium to high chance of showers and thunderstorms elsewhere. Possible heavy rainfall with thunderstorms over the northern Gregory, western Carpentaria and inland parts of the Daly and western Arnhem Districts. Very hot in the southern and eastern...",
-      "issued": "2026-12-18T06:30:00Z",
+      "issued": "2026-12-18T20:00:00Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -387,7 +387,7 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-18T06:30:00Z",
+      "issued": "2026-12-18T19:30:00Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -396,7 +396,7 @@
       "hazard": "fire",
       "title": "F",
       "text": "Note: On occasion Fire Danger Ratings may not adhere to FBI thresholds above due to agency discretion in setting FDRs.",
-      "issued": "2026-12-18T06:30:00Z",
+      "issued": "2026-12-18T19:30:00Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -540,7 +540,7 @@
       "hazard": "other",
       "title": "O",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-18T19:01:02+00:00",
+      "issued": "2026-12-18T22:41:02+00:00",
       "source": "Bureau of Meteorology"
     }
   ]
