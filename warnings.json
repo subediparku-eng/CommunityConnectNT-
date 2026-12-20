@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T23:30:58+00:00",
+  "updated": "2026-12-20T02:18:22+00:00",
   "source": "Bureau of Meteorology anonymous FTP",
   "count": 60,
   "warnings": [
@@ -9,7 +9,7 @@
       "hazard": "storm",
       "title": "For latest warnings go to www.bom.gov.au, subscribe to RSS feeds, call 1300 659 210* or listen for warnings on relevant TV and radio broadca",
       "text": "Partly cloudy. Very high chance of showers. A thunderstorm likely. Light winds becoming north to northwesterly 15 to 20 km/h during the morning then tending west to northwesterly during the afternoon.",
-      "issued": "2026-12-19T23:02:07Z",
+      "issued": "2026-12-19T23:33:50Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -26,8 +26,8 @@
       "level": "watch",
       "hazard": "flood",
       "title": "For latest warnings go to www.bom.gov.au, subscribe to RSS feeds, call 1300 659 210* or listen for warnings on relevant TV and radio broadca",
-      "text": "Partly cloudy. High chance of showers, most likely in the afternoon and evening. A thunderstorm likely in the afternoon and evening, possibly severe with heavy rain which may lead to flash flooding south of Arnhem Highway. Light winds.",
-      "issued": "2026-12-19T23:03:40Z",
+      "text": "Partly cloudy. Very high chance of showers, most likely in the afternoon and evening. A thunderstorm likely in the afternoon and evening, possibly severe with heavy rain which may lead to flash flooding south of Arnhem Highway. Light winds.",
+      "issued": "2026-12-19T23:33:45Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -36,7 +36,7 @@
       "hazard": "storm",
       "title": "For latest warnings go to www.bom.gov.au, subscribe to RSS feeds, call 1300 659 210* or listen for warnings on relevant TV and radio broadca",
       "text": "Partly cloudy. Very high chance of showers, most likely in the afternoon and evening. A thunderstorm likely in the afternoon and evening. Light winds.",
-      "issued": "2026-12-19T23:02:01Z",
+      "issued": "2026-12-19T23:33:55Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -54,7 +54,7 @@
       "hazard": "storm",
       "title": "For latest warnings go to www.bom.gov.au, subscribe to RSS feeds, call 1300 659 210* or listen for warnings on relevant TV and radio broadca",
       "text": "Partly cloudy. High chance of showers, most likely in the afternoon and evening. The chance of a thunderstorm in the afternoon and evening. Light winds becoming northerly 15 to 25 km/h in the morning then becoming light in the evening.",
-      "issued": "2026-12-19T23:02:58Z",
+      "issued": "2026-12-19T23:33:36Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -63,7 +63,7 @@
       "hazard": "flood",
       "title": "For latest warnings go to www.bom.gov.au, subscribe to RSS feeds, call 1300 659 210* or listen for warnings on relevant TV and radio broadca",
       "text": "Partly cloudy. Very high chance of showers, most likely in the late afternoon and evening. A thunderstorm likely in the afternoon and evening, possibly severe with heavy rain which may lead to flash flooding. Light winds.",
-      "issued": "2026-12-19T23:03:03Z",
+      "issued": "2026-12-19T23:33:32Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -81,7 +81,7 @@
       "hazard": "storm",
       "title": "For latest warnings go to www.bom.gov.au, subscribe to RSS feeds, call 1300 659 210* or listen for warnings on relevant TV and radio broadca",
       "text": "Partly cloudy. Very high chance of showers, most likely in the afternoon and evening. A thunderstorm likely in the afternoon and evening. Light winds becoming northwesterly 15 to 20 km/h during the day then becoming light during the afternoon.",
-      "issued": "2026-12-19T23:03:31Z",
+      "issued": "2026-12-19T23:33:27Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -99,7 +99,7 @@
       "hazard": "storm",
       "title": "For latest warnings go to www.bom.gov.au, subscribe to RSS feeds, call 1300 659 210* or listen for warnings on relevant TV and radio broadca",
       "text": "Partly cloudy. Very high chance of showers. A thunderstorm likely. Light winds becoming north to northwesterly 15 to 20 km/h during the afternoon then becoming light during the evening.",
-      "issued": "2026-12-19T23:03:22Z",
+      "issued": "2026-12-19T23:33:23Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -108,7 +108,7 @@
       "hazard": "storm",
       "title": "For latest warnings go to www.bom.gov.au, subscribe to RSS feeds, call 1300 659 210* or listen for warnings on relevant TV and radio broadca",
       "text": "Partly cloudy. Very high chance of showers, most likely in the afternoon and evening. A thunderstorm likely in the afternoon and evening. Light winds becoming northerly 15 to 20 km/h in the middle of the day then becoming light in the evening.",
-      "issued": "2026-12-19T23:03:17Z",
+      "issued": "2026-12-19T23:33:18Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -117,7 +117,7 @@
       "hazard": "storm",
       "title": "For latest warnings go to www.bom.gov.au, subscribe to RSS feeds, call 1300 659 210* or listen for warnings on relevant TV and radio broadca",
       "text": "Partly cloudy. Very high chance of showers. A thunderstorm likely. Light winds becoming northwesterly 15 to 20 km/h during the day then becoming light during the afternoon.",
-      "issued": "2026-12-19T23:03:13Z",
+      "issued": "2026-12-19T23:33:14Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -126,7 +126,7 @@
       "hazard": "storm",
       "title": "For latest warnings go to www.bom.gov.au, subscribe to RSS feeds, call 1300 659 210* or listen for warnings on relevant TV and radio broadca",
       "text": "Cloudy. Very high chance of showers. The chance of a thunderstorm in the morning and afternoon. Light winds becoming northwesterly 15 to 25 km/h during the day then becoming light during the evening.",
-      "issued": "2026-12-19T23:03:08Z",
+      "issued": "2026-12-19T23:33:40Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -171,7 +171,7 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-19T23:00:34Z",
+      "issued": "2026-12-19T23:32:21Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -180,7 +180,7 @@
       "hazard": "storm",
       "title": "A broad trough lies over northern parts of the Territory with a weak pressure gradient across the coastal waters. Northwesterly winds are ex",
       "text": "A broad trough lies over northern parts of the Territory with a weak pressure gradient across the coastal waters. Northwesterly winds are expected to strengthen over the North Tiwi and Arafura coasts from Monday.",
-      "issued": "2026-12-19T23:00:34Z",
+      "issued": "2026-12-19T23:32:21Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -189,7 +189,7 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-19T23:02:07Z",
+      "issued": "2026-12-19T23:33:50Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -207,7 +207,7 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-19T23:03:40Z",
+      "issued": "2026-12-19T23:33:45Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -216,7 +216,7 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-19T23:02:01Z",
+      "issued": "2026-12-19T23:33:55Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -234,16 +234,16 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-19T23:01:55Z",
+      "issued": "2026-12-19T23:32:56Z",
       "source": "Bureau of Meteorology"
     },
     {
       "id": "IDD10198",
       "level": "advice",
       "hazard": "flood",
-      "title": "Partly cloudy. High chance of showers. A thunderstorm likely. Light winds.",
-      "text": "Partly cloudy. High chance of showers, most likely in the afternoon and evening. A thunderstorm likely in the afternoon and evening, possibly severe with heavy rain which may lead to flash flooding south of Arnhem Highway. Light winds.",
-      "issued": "2026-12-19T23:01:55Z",
+      "title": "Partly cloudy. High chance of showers, most likely in the afternoon and evening. A thunderstorm likely from the late morning. Light winds.",
+      "text": "Partly cloudy. Very high chance of showers, most likely in the afternoon and evening. A thunderstorm likely in the afternoon and evening, possibly severe with heavy rain which may lead to flash flooding south of Arnhem Highway. Light winds.",
+      "issued": "2026-12-19T23:32:56Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -252,7 +252,7 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-19T23:02:58Z",
+      "issued": "2026-12-19T23:33:36Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -261,7 +261,7 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-19T23:03:03Z",
+      "issued": "2026-12-19T23:33:32Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -279,7 +279,7 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-19T23:03:31Z",
+      "issued": "2026-12-19T23:33:27Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -297,7 +297,7 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-19T23:03:22Z",
+      "issued": "2026-12-19T23:33:23Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -306,7 +306,7 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-19T23:03:17Z",
+      "issued": "2026-12-19T23:33:18Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -315,7 +315,7 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-19T23:03:13Z",
+      "issued": "2026-12-19T23:33:14Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -324,7 +324,7 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-19T23:01:10Z",
+      "issued": "2026-12-19T23:32:32Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -333,7 +333,7 @@
       "hazard": "storm",
       "title": "Showers. Storm developing.",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-19T23:01:10Z",
+      "issued": "2026-12-19T23:32:32Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -342,7 +342,7 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-19T23:03:46Z",
+      "issued": "2026-12-19T23:34:13Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -351,7 +351,7 @@
       "hazard": "storm",
       "title": "Partly cloudy. High chance of showers. A thunderstorm likely in the afternoon and evening. Light winds becoming northerly 15 to 20 km/h in t",
       "text": "Mostly sunny morning. Medium chance of showers, most likely in the afternoon and evening. The chance of a thunderstorm in the afternoon and evening. Winds northerly 15 to 20 km/h becoming light during the morning then becoming east to southeasterly 15 to 20 km/h during the afternoon.",
-      "issued": "2026-12-19T23:03:46Z",
+      "issued": "2026-12-19T23:34:13Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -360,7 +360,7 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-19T23:03:08Z",
+      "issued": "2026-12-19T23:33:40Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -405,7 +405,7 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-19T23:00:40Z",
+      "issued": "2026-12-19T23:32:43Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -414,7 +414,7 @@
       "hazard": "storm",
       "title": "A broad trough lies over northern parts of the Territory with a weak pressure gradient across the coastal waters. Northwesterly winds are ex",
       "text": "A broad trough lies over northern parts of the Territory with a weak pressure gradient across the coastal waters. Northwesterly winds are expected to strengthen over the North Tiwi and Arafura coasts from Monday.",
-      "issued": "2026-12-19T23:00:40Z",
+      "issued": "2026-12-19T23:32:43Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -423,7 +423,7 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-19T23:00:50Z",
+      "issued": "2026-12-19T23:33:10Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -432,7 +432,7 @@
       "hazard": "storm",
       "title": "A broad trough lies over northern parts of the Territory with a weak pressure gradient across the coastal waters. Northwesterly winds are ex",
       "text": "A broad trough lies over northern parts of the Territory with a weak pressure gradient across the coastal waters. Northwesterly winds are expected to strengthen over the North Tiwi and Arafura coasts from Monday.",
-      "issued": "2026-12-19T23:00:50Z",
+      "issued": "2026-12-19T23:33:10Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -441,7 +441,7 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-19T23:02:54Z",
+      "issued": "2026-12-19T23:33:06Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -450,7 +450,7 @@
       "hazard": "storm",
       "title": "A broad trough lies over northern parts of the Territory with a weak pressure gradient across the coastal waters. Northwesterly winds are ex",
       "text": "A broad trough lies over northern parts of the Territory with a weak pressure gradient across the coastal waters. Northwesterly winds are expected to strengthen over the North Tiwi and Arafura coasts from Monday.",
-      "issued": "2026-12-19T23:02:54Z",
+      "issued": "2026-12-19T23:33:06Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -459,7 +459,7 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-19T23:00:54Z",
+      "issued": "2026-12-19T23:32:57Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -468,7 +468,7 @@
       "hazard": "storm",
       "title": "A broad trough lies over northern parts of the Territory with a weak pressure gradient across the coastal waters. Northwesterly winds are ex",
       "text": "A broad trough lies over northern parts of the Territory with a weak pressure gradient across the coastal waters. Northwesterly winds are expected to strengthen over the North Tiwi and Arafura coasts from Monday.",
-      "issued": "2026-12-19T23:00:54Z",
+      "issued": "2026-12-19T23:32:57Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -477,7 +477,7 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-19T23:01:04Z",
+      "issued": "2026-12-19T23:33:01Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -486,7 +486,7 @@
       "hazard": "storm",
       "title": "A broad trough lies over northern parts of the Territory with a weak pressure gradient across the coastal waters. Northwesterly winds are ex",
       "text": "A broad trough lies over northern parts of the Territory with a weak pressure gradient across the coastal waters. Northwesterly winds are expected to strengthen over the North Tiwi and Arafura coasts from Monday.",
-      "issued": "2026-12-19T23:01:04Z",
+      "issued": "2026-12-19T23:33:01Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -495,7 +495,7 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-19T23:00:59Z",
+      "issued": "2026-12-19T23:32:51Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -504,7 +504,7 @@
       "hazard": "storm",
       "title": "A broad trough lies over northern parts of the Territory with a weak pressure gradient across the coastal waters. Northwesterly winds are ex",
       "text": "A broad trough lies over northern parts of the Territory with a weak pressure gradient across the coastal waters. Northwesterly winds are expected to strengthen over the North Tiwi and Arafura coasts from Monday.",
-      "issued": "2026-12-19T23:00:59Z",
+      "issued": "2026-12-19T23:32:51Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -513,7 +513,7 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-19T23:00:45Z",
+      "issued": "2026-12-19T23:32:47Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -522,7 +522,7 @@
       "hazard": "storm",
       "title": "A broad trough lies over northern parts of the Territory with a weak pressure gradient across the coastal waters. Northwesterly winds are ex",
       "text": "A broad trough lies over northern parts of the Territory with a weak pressure gradient across the coastal waters. Northwesterly winds are expected to strengthen over the North Tiwi and Arafura coasts from Monday.",
-      "issued": "2026-12-19T23:00:45Z",
+      "issued": "2026-12-19T23:32:47Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -540,7 +540,7 @@
       "hazard": "other",
       "title": "O",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-19T23:21:02+00:00",
+      "issued": "2026-12-20T02:11:02+00:00",
       "source": "Bureau of Meteorology"
     }
   ]
