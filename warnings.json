@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-22T23:28:39+00:00",
+  "updated": "2026-12-23T03:34:33+00:00",
   "source": "Bureau of Meteorology anonymous FTP",
-  "count": 63,
+  "count": 60,
   "warnings": [
     {
       "id": "IDD10150",
@@ -145,24 +145,6 @@
       "title": "Fire Weather Warning",
       "text": "Light to moderate northerly winds in the north, ahead of dry, fresh and gusty southerly winds extending from the south in the early morning. Isolated thunderstorms possible ahead of the change.",
       "issued": "2026-12-22T19:07:36Z",
-      "source": "Bureau of Meteorology"
-    },
-    {
-      "id": "IDD20565.amoc",
-      "level": "watch",
-      "hazard": "flood",
-      "title": "Flood Warning for Waterhouse River and Waterhouse River at Beswick Bridge",
-      "text": "Flood Warning for Waterhouse River and Waterhouse River at Beswick Bridge",
-      "issued": "2026-12-21T23:27:58Z",
-      "source": "Bureau of Meteorology"
-    },
-    {
-      "id": "IDD20565",
-      "level": "watch",
-      "hazard": "flood",
-      "title": "Final Flood Warning for the Waterhouse River",
-      "text": "Minor flooding is no longer likely at Beswick Bridge after a below minor flood peak was observed during Monday evening. Renewed rises are likely over the next few days with continued periods of rainfall and showers. The situation will be monitored and warnings issued if required.",
-      "issued": "2026-12-21T23:27:58Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -553,21 +535,12 @@
       "source": "Bureau of Meteorology"
     },
     {
-      "id": "IDD20565.cap",
-      "level": "advice",
-      "hazard": "flood",
-      "title": "IDD20565.cap",
-      "text": "* Don't drive, walk, swim or play in floodwater because it is dangerous. * Stay away from flooded drains, rivers, streams and waterways. * Obey road closure signs. Plan ahead so you don't drive on flooded roads. * Check the ABC and local media for updates. The situation can change quickly, so stay informed. * For...",
-      "issued": "",
-      "source": "Bureau of Meteorology"
-    },
-    {
       "id": "IDD60920",
       "level": "advice",
       "hazard": "other",
       "title": "O",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-22T23:21:02+00:00",
+      "issued": "2026-12-23T03:31:03+00:00",
       "source": "Bureau of Meteorology"
     }
   ]
