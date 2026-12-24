@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-24T02:47:35+00:00",
+  "updated": "2026-12-24T09:31:55+00:00",
   "source": "Bureau of Meteorology anonymous FTP",
-  "count": 57,
+  "count": 60,
   "warnings": [
     {
       "id": "IDD10150",
       "level": "watch",
       "hazard": "storm",
       "title": "For latest warnings go to www.bom.gov.au, subscribe to RSS feeds, call 1300 659 210* or listen for warnings on relevant TV and radio broadca",
-      "text": "Partly cloudy. Medium chance of showers, most likely in the morning and afternoon. The chance of a thunderstorm in the afternoon and evening. Light winds becoming northwest to southwesterly 15 to 20 km/h during the day then tending northwesterly during the afternoon.",
-      "issued": "2026-12-24T00:09:59Z",
+      "text": "Partly cloudy. High chance of showers, most likely in the morning and afternoon. The chance of a thunderstorm in the afternoon and evening. Light winds becoming west to northwesterly 15 to 20 km/h in the middle of the day then becoming light in the late afternoon.",
+      "issued": "2026-12-24T07:24:45Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -18,7 +18,7 @@
       "hazard": "other",
       "title": "For latest warnings go to www.bom.gov.au, subscribe to RSS feeds, call 1300 659 210* or listen for warnings on relevant TV and radio broadca",
       "text": "For latest warnings go to www.bom.gov.au, subscribe to RSS feeds, call 1300 659 210* or listen for warnings on relevant TV and radio broadcasts.",
-      "issued": "2026-12-23T22:54:34Z",
+      "issued": "2026-12-24T07:23:50Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -26,8 +26,8 @@
       "level": "watch",
       "hazard": "storm",
       "title": "For latest warnings go to www.bom.gov.au, subscribe to RSS feeds, call 1300 659 210* or listen for warnings on relevant TV and radio broadca",
-      "text": "Partly cloudy. Medium chance of showers. The chance of a thunderstorm in the afternoon and evening. Winds south to southwesterly 15 to 20 km/h becoming light in the early afternoon.",
-      "issued": "2026-12-24T00:10:07Z",
+      "text": "Partly cloudy. Medium chance of showers north of Arnhem Highway, slight chance elsewhere. The chance of a thunderstorm in the afternoon and evening. Light winds becoming north to northwesterly 15 to 20 km/h during the afternoon then becoming light during the evening.",
+      "issued": "2026-12-24T07:24:40Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -35,8 +35,8 @@
       "level": "watch",
       "hazard": "storm",
       "title": "For latest warnings go to www.bom.gov.au, subscribe to RSS feeds, call 1300 659 210* or listen for warnings on relevant TV and radio broadca",
-      "text": "Partly cloudy. Medium chance of showers, most likely later in the day. The chance of a thunderstorm later in the day. Light winds becoming westerly 15 to 20 km/h during the day.",
-      "issued": "2026-12-24T00:10:12Z",
+      "text": "Partly cloudy. Medium chance of showers, most likely later in the day. The chance of a thunderstorm. Light winds becoming westerly 15 to 20 km/h during the day.",
+      "issued": "2026-12-24T07:24:50Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -45,7 +45,7 @@
       "hazard": "other",
       "title": "For latest warnings go to www.bom.gov.au, subscribe to RSS feeds, call 1300 659 210* or listen for warnings on relevant TV and radio broadca",
       "text": "For latest warnings go to www.bom.gov.au, subscribe to RSS feeds, call 1300 659 210* or listen for warnings on relevant TV and radio broadcasts.",
-      "issued": "2026-12-23T22:58:30Z",
+      "issued": "2026-12-24T07:24:54Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -53,17 +53,17 @@
       "level": "watch",
       "hazard": "storm",
       "title": "For latest warnings go to www.bom.gov.au, subscribe to RSS feeds, call 1300 659 210* or listen for warnings on relevant TV and radio broadca",
-      "text": "Mostly sunny morning. Slight chance of a shower, most likely in the afternoon. The chance of a thunderstorm in the afternoon and evening. Winds west to southwesterly 15 to 20 km/h shifting northeasterly during the afternoon then becoming light during the evening.",
-      "issued": "2026-12-24T00:09:54Z",
+      "text": "Mostly sunny morning. Slight chance of a shower, most likely in the afternoon and evening. The chance of a thunderstorm in the late afternoon and evening. Winds west to southwesterly 15 to 20 km/h shifting northeasterly in the early afternoon then becoming light in the evening.",
+      "issued": "2026-12-24T07:23:56Z",
       "source": "Bureau of Meteorology"
     },
     {
       "id": "IDD10200",
       "level": "watch",
-      "hazard": "storm",
+      "hazard": "other",
       "title": "For latest warnings go to www.bom.gov.au, subscribe to RSS feeds, call 1300 659 210* or listen for warnings on relevant TV and radio broadca",
-      "text": "Partly cloudy. Medium chance of showers, most likely in the late afternoon and evening. The chance of a thunderstorm in the afternoon and evening. Light winds.",
-      "issued": "2026-12-24T00:09:49Z",
+      "text": "For latest warnings go to www.bom.gov.au, subscribe to RSS feeds, call 1300 659 210* or listen for warnings on relevant TV and radio broadcasts.",
+      "issued": "2026-12-24T07:24:02Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -72,7 +72,7 @@
       "hazard": "other",
       "title": "For latest warnings go to www.bom.gov.au, subscribe to RSS feeds, call 1300 659 210* or listen for warnings on relevant TV and radio broadca",
       "text": "For latest warnings go to www.bom.gov.au, subscribe to RSS feeds, call 1300 659 210* or listen for warnings on relevant TV and radio broadcasts.",
-      "issued": "2026-12-23T22:54:48Z",
+      "issued": "2026-12-24T07:24:07Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -80,8 +80,8 @@
       "level": "watch",
       "hazard": "storm",
       "title": "For latest warnings go to www.bom.gov.au, subscribe to RSS feeds, call 1300 659 210* or listen for warnings on relevant TV and radio broadca",
-      "text": "Partly cloudy. High chance of showers, most likely later in the day. The chance of a thunderstorm. Light winds becoming westerly 15 to 20 km/h during the day.",
-      "issued": "2026-12-24T00:09:44Z",
+      "text": "Partly cloudy. Medium chance of showers, most likely in the afternoon. The chance of a thunderstorm in the afternoon and evening. Light winds becoming northerly 15 to 20 km/h during the afternoon then becoming light during the evening.",
+      "issued": "2026-12-24T07:24:12Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -90,7 +90,7 @@
       "hazard": "other",
       "title": "For latest warnings go to www.bom.gov.au, subscribe to RSS feeds, call 1300 659 210* or listen for warnings on relevant TV and radio broadca",
       "text": "For latest warnings go to www.bom.gov.au, subscribe to RSS feeds, call 1300 659 210* or listen for warnings on relevant TV and radio broadcasts.",
-      "issued": "2026-12-24T00:09:40Z",
+      "issued": "2026-12-24T07:24:17Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -98,8 +98,8 @@
       "level": "watch",
       "hazard": "storm",
       "title": "For latest warnings go to www.bom.gov.au, subscribe to RSS feeds, call 1300 659 210* or listen for warnings on relevant TV and radio broadca",
-      "text": "Partly cloudy. Slight chance of a shower. The chance of a thunderstorm in the afternoon and evening. Light winds becoming westerly 15 to 20 km/h during the afternoon then becoming light during the evening.",
-      "issued": "2026-12-24T00:09:35Z",
+      "text": "Partly cloudy. Medium chance of showers. The chance of a thunderstorm in the late afternoon and evening. Light winds becoming westerly 15 to 20 km/h in the early afternoon then becoming light in the late afternoon.",
+      "issued": "2026-12-24T07:24:21Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -107,8 +107,8 @@
       "level": "watch",
       "hazard": "storm",
       "title": "For latest warnings go to www.bom.gov.au, subscribe to RSS feeds, call 1300 659 210* or listen for warnings on relevant TV and radio broadca",
-      "text": "Partly cloudy. High chance of showers, most likely in the afternoon. The chance of a thunderstorm in the afternoon and evening. Light winds becoming northwesterly 15 to 20 km/h during the day then becoming light during the afternoon.",
-      "issued": "2026-12-24T00:09:30Z",
+      "text": "Partly cloudy. Medium chance of showers, most likely in the afternoon and evening. The chance of a thunderstorm in the afternoon and evening. Light winds becoming northwesterly 15 to 20 km/h in the early afternoon then becoming light in the late afternoon.",
+      "issued": "2026-12-24T07:24:26Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -116,8 +116,8 @@
       "level": "watch",
       "hazard": "storm",
       "title": "For latest warnings go to www.bom.gov.au, subscribe to RSS feeds, call 1300 659 210* or listen for warnings on relevant TV and radio broadca",
-      "text": "Partly cloudy. Medium chance of showers, most likely later in the day. The chance of a thunderstorm. Light winds becoming westerly 15 to 20 km/h during the day.",
-      "issued": "2026-12-24T00:09:26Z",
+      "text": "Partly cloudy. Medium chance of showers, most likely in the morning and afternoon. The chance of a thunderstorm in the afternoon and evening. Light winds becoming northwesterly 15 to 20 km/h during the afternoon then becoming light during the evening.",
+      "issued": "2026-12-24T07:24:31Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -125,8 +125,35 @@
       "level": "watch",
       "hazard": "storm",
       "title": "For latest warnings go to www.bom.gov.au, subscribe to RSS feeds, call 1300 659 210* or listen for warnings on relevant TV and radio broadca",
-      "text": "Partly cloudy. High chance of showers, most likely in the morning and afternoon. The chance of a thunderstorm in the afternoon. Light winds becoming westerly 15 to 20 km/h during the day then tending northwesterly during the afternoon.",
-      "issued": "2026-12-24T00:09:21Z",
+      "text": "Partly cloudy. High chance of showers, most likely in the morning and afternoon. The chance of a thunderstorm in the afternoon and evening. Light winds becoming westerly 15 to 20 km/h in the middle of the day then tending northwesterly in the late afternoon.",
+      "issued": "2026-12-24T07:24:35Z",
+      "source": "Bureau of Meteorology"
+    },
+    {
+      "id": "IDD20105.amoc",
+      "level": "watch",
+      "hazard": "storm",
+      "title": "Strong Wind Warning for coastal waters between Cape Wessel and Cape Arnhem for Friday",
+      "text": "Strong Wind Warning for coastal waters between Cape Wessel and Cape Arnhem for Friday",
+      "issued": "2026-12-24T05:00:00Z",
+      "source": "Bureau of Meteorology"
+    },
+    {
+      "id": "IDD20105.cap",
+      "level": "watch",
+      "hazard": "storm",
+      "title": "IDD20105.cap",
+      "text": "Strong Wind Warning for coastal waters between Cape Wessel and Cape Arnhem for 25 December",
+      "issued": "",
+      "source": "Bureau of Meteorology"
+    },
+    {
+      "id": "IDD20105",
+      "level": "watch",
+      "hazard": "storm",
+      "title": "Marine Wind Warning Summary for the Northern Territory",
+      "text": "Check the latest Coastal Waters Forecast or Local Waters Forecast at http://www.bom.gov.au/nt/forecasts/map.shtml for information on wind, wave and weather conditions for these coastal zones.",
+      "issued": "2026-12-24T05:00:00Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -135,16 +162,16 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-23T17:00:00Z",
+      "issued": "2026-12-24T05:30:00Z",
       "source": "Bureau of Meteorology"
     },
     {
       "id": "IDD10111",
       "level": "advice",
       "hazard": "storm",
-      "title": "A trough lies across the northern Top End. Another trough is moving northwards through central districts as a ridge builds over Central Aust",
-      "text": "Sunny south of Daly Waters. A high chance of showers and thunderstorms over the Tiwi Islands and northwest Top End, decreasing to a slight to medium chance elsewhere north of Daly Waters. Possible heavy rainfall with thunderstorms over the northwest Top End. Very hot between Mataranka and Tennant Creek. Moderate...",
-      "issued": "2026-12-23T17:00:00Z",
+      "title": "A trough lies through the Top End with a low developing in the trough over the Arnhem District. This low will move east, crossing Cape York ",
+      "text": "A slight to medium chance of showers and thunderstorms over the Top End and far northern Gregory District, increasing to a high chance over the far northwest Top End. Sunny elsewhere. Possible heavy rainfall with thunderstorms over the northwest Top End. Very hot between Renner Springs and Katherine. Moderate...",
+      "issued": "2026-12-24T05:30:00Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -153,16 +180,16 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-24T00:08:26Z",
+      "issued": "2026-12-24T05:00:00Z",
       "source": "Bureau of Meteorology"
     },
     {
       "id": "IDD10112",
       "level": "advice",
       "hazard": "other",
-      "title": "A trough lies the Top End with a low developing in the trough over the Arnhem District. This low will move east, crossing Cape York Peninsul",
-      "text": "* Calls to 1300 number cost around 27.5c inc. GST, higher from mobiles or public phones. Marine forecasts are also available on VHF and HF radio. View the radio schedule on www.bom.gov.au/marine",
-      "issued": "2026-12-24T00:08:26Z",
+      "title": "A trough lies through the Top End with a low developing in the trough over the Arnhem District. This low will move east crossing Cape York P",
+      "text": "A trough lies through the Top End with a low developing in the trough over the Arnhem District. This low will move east crossing Cape York Peninsula late on Friday while the trough remains through the Top End during the weekend, bringing a northwest to southwesterly flow to coastal waters.",
+      "issued": "2026-12-24T05:00:00Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -171,7 +198,7 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-24T00:09:59Z",
+      "issued": "2026-12-24T07:24:45Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -180,7 +207,7 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-23T22:54:34Z",
+      "issued": "2026-12-24T07:23:50Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -189,7 +216,7 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-24T00:10:07Z",
+      "issued": "2026-12-24T07:24:40Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -198,7 +225,7 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-24T00:10:12Z",
+      "issued": "2026-12-24T07:24:50Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -207,7 +234,7 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-23T22:58:30Z",
+      "issued": "2026-12-24T07:24:54Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -216,16 +243,16 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-24T00:09:01Z",
+      "issued": "2026-12-24T07:23:55Z",
       "source": "Bureau of Meteorology"
     },
     {
       "id": "IDD10198",
       "level": "advice",
       "hazard": "storm",
-      "title": "Partly cloudy. Medium chance of showers, most likely in the afternoon and evening. The chance of a thunderstorm. Light winds becoming wester",
-      "text": "Partly cloudy. Medium chance of showers, most likely in the morning and afternoon. The chance of a thunderstorm in the afternoon and evening. Light winds becoming northwest to southwesterly 15 to 20 km/h during the day then tending northwesterly during the afternoon.",
-      "issued": "2026-12-24T00:09:01Z",
+      "title": "Partly cloudy. Medium chance of showers. The chance of a thunderstorm. Winds westerly 15 to 20 km/h becoming light in the late afternoon.",
+      "text": "Partly cloudy. Medium chance of showers north of Arnhem Highway, slight chance elsewhere. The chance of a thunderstorm in the afternoon and evening. Light winds becoming north to northwesterly 15 to 20 km/h during the afternoon then becoming light during the evening.",
+      "issued": "2026-12-24T07:23:55Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -234,7 +261,7 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-24T00:09:54Z",
+      "issued": "2026-12-24T07:23:56Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -243,7 +270,7 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-24T00:09:49Z",
+      "issued": "2026-12-24T07:24:02Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -252,7 +279,7 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-23T22:54:48Z",
+      "issued": "2026-12-24T07:24:07Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -261,7 +288,7 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-24T00:09:44Z",
+      "issued": "2026-12-24T07:24:12Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -270,7 +297,7 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-24T00:09:40Z",
+      "issued": "2026-12-24T07:24:17Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -279,7 +306,7 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-24T00:09:35Z",
+      "issued": "2026-12-24T07:24:21Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -288,7 +315,7 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-24T00:09:30Z",
+      "issued": "2026-12-24T07:24:26Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -297,7 +324,7 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-24T00:09:26Z",
+      "issued": "2026-12-24T07:24:31Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -306,7 +333,7 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-24T00:08:43Z",
+      "issued": "2026-12-24T07:22:15Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -315,7 +342,7 @@
       "hazard": "storm",
       "title": "Shower or two. Possible storm.",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-24T00:08:43Z",
+      "issued": "2026-12-24T07:22:15Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -324,16 +351,16 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-24T00:10:31Z",
+      "issued": "2026-12-24T07:25:03Z",
       "source": "Bureau of Meteorology"
     },
     {
       "id": "IDD10208",
       "level": "advice",
       "hazard": "storm",
-      "title": "Partly cloudy. Medium chance of showers, most likely in the afternoon and evening. The chance of a thunderstorm. Light winds becoming northw",
-      "text": "Mostly sunny morning. Slight chance of a shower, most likely in the afternoon. The chance of a thunderstorm in the afternoon and evening. Winds west to southwesterly 15 to 20 km/h shifting northeasterly during the afternoon then becoming light during the evening.",
-      "issued": "2026-12-24T00:10:31Z",
+      "title": "Partly cloudy. Medium chance of showers. The chance of a thunderstorm. Winds westerly 15 to 20 km/h becoming light in the evening.",
+      "text": "Mostly sunny morning. Slight chance of a shower, most likely in the afternoon and evening. The chance of a thunderstorm in the late afternoon and evening. Winds west to southwesterly 15 to 20 km/h shifting northeasterly in the early afternoon then becoming light in the evening.",
+      "issued": "2026-12-24T07:25:03Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -342,7 +369,7 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-24T00:09:21Z",
+      "issued": "2026-12-24T07:24:35Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -351,16 +378,16 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-23T20:00:00Z",
+      "issued": "2026-12-24T06:31:41Z",
       "source": "Bureau of Meteorology"
     },
     {
       "id": "IDD10721",
       "level": "advice",
       "hazard": "storm",
-      "title": "Sunny south of Barrow Creek. A medium to high chance of showers and thunderstorms over the Top End and northwest Gregory District, decreasin",
-      "text": "Sunny south of Barrow Creek. A medium to high chance of showers and thunderstorms over the Top End and northwest Gregory District, decreasing to a slight to medium chance elsewhere north of Barrow Creek. Possible heavy rainfall with thunderstorms over the Top End. Moderate to fresh and gusty southeasterly winds,...",
-      "issued": "2026-12-23T20:00:00Z",
+      "title": "Sunny south of Daly Waters. A high chance of showers and thunderstorms over the northern and western Top End, decreasing to a slight to medi",
+      "text": "Sunny south of Daly Waters. A high chance of showers and thunderstorms over the northern and western Top End, decreasing to a slight to medium chance elsewhere. Possible heavy rainfall with thunderstorms over the Top End. Very hot between Renner Springs and Katherine. Moderate to fresh and gusty southeasterly winds...",
+      "issued": "2026-12-24T06:31:41Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -369,7 +396,7 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-23T19:30:00Z",
+      "issued": "2026-12-24T06:31:13Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -378,7 +405,7 @@
       "hazard": "fire",
       "title": "F",
       "text": "Note: On occasion Fire Danger Ratings may not adhere to FBI thresholds above due to agency discretion in setting FDRs.",
-      "issued": "2026-12-23T19:30:00Z",
+      "issued": "2026-12-24T06:31:13Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -387,16 +414,16 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-24T00:08:47Z",
+      "issued": "2026-12-24T05:00:00Z",
       "source": "Bureau of Meteorology"
     },
     {
       "id": "IDD11030",
       "level": "advice",
-      "hazard": "storm",
-      "title": "A trough lies the Top End with a low developing in the trough over the Arnhem District. This low will move east, crossing Cape York Peninsul",
-      "text": "Variable about 10 knots becoming southeast to southwesterly 10 to 15 knots in the early morning then becoming variable about 10 knots in the late evening. Winds reaching up to 20 knots inshore in the early afternoon.",
-      "issued": "2026-12-24T00:08:47Z",
+      "hazard": "other",
+      "title": "A trough lies through the Top End with a low developing in the trough over the Arnhem District. This low will move east crossing Cape York P",
+      "text": "A trough lies through the Top End with a low developing in the trough over the Arnhem District. This low will move east crossing Cape York Peninsula late on Friday while the trough remains through the Top End during the weekend, bringing a northwest to southwesterly flow to coastal waters.",
+      "issued": "2026-12-24T05:00:00Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -405,16 +432,16 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-24T00:08:52Z",
+      "issued": "2026-12-24T05:00:00Z",
       "source": "Bureau of Meteorology"
     },
     {
       "id": "IDD11032",
       "level": "advice",
       "hazard": "other",
-      "title": "A trough lies the Top End with a low developing in the trough over the Arnhem District. This low will move east, crossing Cape York Peninsul",
-      "text": "* Calls to 1300 number cost around 27.5c inc. GST, higher from mobiles or public phones. Marine forecasts are also available on VHF and HF radio. View the radio schedule on www.bom.gov.au/marine",
-      "issued": "2026-12-24T00:08:52Z",
+      "title": "A trough lies through the Top End with a low developing in the trough over the Arnhem District. This low will move east crossing Cape York P",
+      "text": "A trough lies through the Top End with a low developing in the trough over the Arnhem District. This low will move east crossing Cape York Peninsula late on Friday while the trough remains through the Top End during the weekend, bringing a northwest to southwesterly flow to coastal waters.",
+      "issued": "2026-12-24T05:00:00Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -423,16 +450,16 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-24T00:08:57Z",
+      "issued": "2026-12-24T05:00:00Z",
       "source": "Bureau of Meteorology"
     },
     {
       "id": "IDD11033",
       "level": "advice",
       "hazard": "other",
-      "title": "A trough lies the Top End with a low developing in the trough over the Arnhem District. This low will move east, crossing Cape York Peninsul",
-      "text": "* Calls to 1300 number cost around 27.5c inc. GST, higher from mobiles or public phones. Marine forecasts are also available on VHF and HF radio. View the radio schedule on www.bom.gov.au/marine",
-      "issued": "2026-12-24T00:08:57Z",
+      "title": "A trough lies through the Top End with a low developing in the trough over the Arnhem District. This low will move east crossing Cape York P",
+      "text": "A trough lies through the Top End with a low developing in the trough over the Arnhem District. This low will move east crossing Cape York Peninsula late on Friday while the trough remains through the Top End during the weekend, bringing a northwest to southwesterly flow to coastal waters.",
+      "issued": "2026-12-24T05:00:00Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -441,16 +468,16 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-24T00:09:02Z",
+      "issued": "2026-12-24T05:00:00Z",
       "source": "Bureau of Meteorology"
     },
     {
       "id": "IDD11034",
       "level": "advice",
       "hazard": "other",
-      "title": "A trough lies the Top End with a low developing in the trough over the Arnhem District. This low will move east, crossing Cape York Peninsul",
-      "text": "* Calls to 1300 number cost around 27.5c inc. GST, higher from mobiles or public phones. Marine forecasts are also available on VHF and HF radio. View the radio schedule on www.bom.gov.au/marine",
-      "issued": "2026-12-24T00:09:02Z",
+      "title": "A trough lies through the Top End with a low developing in the trough over the Arnhem District. This low will move east crossing Cape York P",
+      "text": "A trough lies through the Top End with a low developing in the trough over the Arnhem District. This low will move east crossing Cape York Peninsula late on Friday while the trough remains through the Top End during the weekend, bringing a northwest to southwesterly flow to coastal waters.",
+      "issued": "2026-12-24T05:00:00Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -459,16 +486,16 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-24T00:09:07Z",
+      "issued": "2026-12-24T05:00:00Z",
       "source": "Bureau of Meteorology"
     },
     {
       "id": "IDD11035",
       "level": "advice",
       "hazard": "other",
-      "title": "A trough lies the Top End with a low developing in the trough over the Arnhem District. This low will move east, crossing Cape York Peninsul",
-      "text": "* Calls to 1300 number cost around 27.5c inc. GST, higher from mobiles or public phones. Marine forecasts are also available on VHF and HF radio. View the radio schedule on www.bom.gov.au/marine",
-      "issued": "2026-12-24T00:09:07Z",
+      "title": "A trough lies through the Top End with a low developing in the trough over the Arnhem District. This low will move east crossing Cape York P",
+      "text": "A trough lies through the Top End with a low developing in the trough over the Arnhem District. This low will move east crossing Cape York Peninsula late on Friday while the trough remains through the Top End during the weekend, bringing a northwest to southwesterly flow to coastal waters.",
+      "issued": "2026-12-24T05:00:00Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -477,16 +504,16 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-24T00:09:12Z",
+      "issued": "2026-12-24T05:00:00Z",
       "source": "Bureau of Meteorology"
     },
     {
       "id": "IDD11036",
       "level": "advice",
       "hazard": "other",
-      "title": "A trough lies the Top End with a low developing in the trough over the Arnhem District. This low will move east, crossing Cape York Peninsul",
-      "text": "* Calls to 1300 number cost around 27.5c inc. GST, higher from mobiles or public phones. Marine forecasts are also available on VHF and HF radio. View the radio schedule on www.bom.gov.au/marine",
-      "issued": "2026-12-24T00:09:12Z",
+      "title": "A trough lies through the Top End with a low developing in the trough over the Arnhem District. This low will move east crossing Cape York P",
+      "text": "A trough lies through the Top End with a low developing in the trough over the Arnhem District. This low will move east crossing Cape York Peninsula late on Friday while the trough remains through the Top End during the weekend, bringing a northwest to southwesterly flow to coastal waters.",
+      "issued": "2026-12-24T05:00:00Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -495,16 +522,16 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-24T00:09:17Z",
+      "issued": "2026-12-24T05:00:00Z",
       "source": "Bureau of Meteorology"
     },
     {
       "id": "IDD11037",
       "level": "advice",
-      "hazard": "storm",
-      "title": "A trough lies the Top End with a low developing in the trough over the Arnhem District. This low will move east, crossing Cape York Peninsul",
-      "text": "Variable about 10 knots becoming southeast to southwesterly 10 to 15 knots in the early morning then becoming variable about 10 knots in the late evening. Winds reaching up to 20 knots inshore in the early afternoon.",
-      "issued": "2026-12-24T00:09:17Z",
+      "hazard": "other",
+      "title": "A trough lies through the Top End with a low developing in the trough over the Arnhem District. This low will move east crossing Cape York P",
+      "text": "A trough lies through the Top End with a low developing in the trough over the Arnhem District. This low will move east crossing Cape York Peninsula late on Friday while the trough remains through the Top End during the weekend, bringing a northwest to southwesterly flow to coastal waters.",
+      "issued": "2026-12-24T05:00:00Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -513,7 +540,7 @@
       "hazard": "other",
       "title": "O",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-24T02:41:02+00:00",
+      "issued": "2026-12-24T09:21:02+00:00",
       "source": "Bureau of Meteorology"
     }
   ]
