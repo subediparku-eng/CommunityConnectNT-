@@ -1,24 +1,24 @@
 {
-  "updated": "2026-12-26T01:49:11+00:00",
+  "updated": "2026-12-26T07:52:59+00:00",
   "source": "Bureau of Meteorology anonymous FTP",
-  "count": 57,
+  "count": 60,
   "warnings": [
     {
       "id": "IDD10150",
       "level": "watch",
       "hazard": "storm",
       "title": "For latest warnings go to www.bom.gov.au, subscribe to RSS feeds, call 1300 659 210* or listen for warnings on relevant TV and radio broadca",
-      "text": "Partly cloudy. Medium chance of showers, most likely in the morning and afternoon. The chance of a thunderstorm in the afternoon and evening. Light winds becoming north to northwesterly 15 to 20 km/h in the early afternoon then becoming light in the late afternoon.",
-      "issued": "2026-12-26T00:39:18Z",
+      "text": "Mostly sunny morning. Medium chance of showers, most likely in the afternoon. The chance of a thunderstorm in the afternoon and evening. Light winds becoming northwesterly 15 to 20 km/h during the day then becoming light during the evening.",
+      "issued": "2026-12-26T05:20:00Z",
       "source": "Bureau of Meteorology"
     },
     {
       "id": "IDD10161",
       "level": "watch",
-      "hazard": "storm",
+      "hazard": "other",
       "title": "For latest warnings go to www.bom.gov.au, subscribe to RSS feeds, call 1300 659 210* or listen for warnings on relevant TV and radio broadca",
-      "text": "Sunny. Winds northwest to northeasterly 15 to 25 km/h becoming northwesterly 20 to 30 km/h during the morning then becoming light during the day.",
-      "issued": "2026-12-25T22:52:30Z",
+      "text": "For latest warnings go to www.bom.gov.au, subscribe to RSS feeds, call 1300 659 210* or listen for warnings on relevant TV and radio broadcasts.",
+      "issued": "2026-12-26T05:20:00Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -26,8 +26,8 @@
       "level": "watch",
       "hazard": "storm",
       "title": "For latest warnings go to www.bom.gov.au, subscribe to RSS feeds, call 1300 659 210* or listen for warnings on relevant TV and radio broadca",
-      "text": "Partly cloudy. Medium chance of showers north of Arnhem Highway, slight chance elsewhere. The chance of a thunderstorm in the afternoon and evening. Light winds.",
-      "issued": "2026-12-26T00:39:23Z",
+      "text": "Partly cloudy. High chance of showers, most likely later in the day. The chance of a thunderstorm. Light winds becoming west to northwesterly 15 to 20 km/h during the day.",
+      "issued": "2026-12-26T05:20:00Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -35,17 +35,17 @@
       "level": "watch",
       "hazard": "storm",
       "title": "For latest warnings go to www.bom.gov.au, subscribe to RSS feeds, call 1300 659 210* or listen for warnings on relevant TV and radio broadca",
-      "text": "Partly cloudy. Medium chance of showers, most likely later in the day. The chance of a thunderstorm later in the day. Light winds becoming westerly 15 to 20 km/h during the day.",
-      "issued": "2026-12-26T00:39:28Z",
+      "text": "Partly cloudy. Medium chance of showers, most likely in the afternoon and evening. The chance of a thunderstorm in the afternoon and evening. Light winds becoming westerly 15 to 20 km/h during the day then becoming light during the afternoon.",
+      "issued": "2026-12-26T05:20:00Z",
       "source": "Bureau of Meteorology"
     },
     {
       "id": "IDD10197",
       "level": "watch",
-      "hazard": "other",
+      "hazard": "storm",
       "title": "For latest warnings go to www.bom.gov.au, subscribe to RSS feeds, call 1300 659 210* or listen for warnings on relevant TV and radio broadca",
-      "text": "For latest warnings go to www.bom.gov.au, subscribe to RSS feeds, call 1300 659 210* or listen for warnings on relevant TV and radio broadcasts.",
-      "issued": "2026-12-25T22:52:59Z",
+      "text": "Sunny morning. The chance of a thunderstorm in the afternoon and evening. Light winds becoming southwesterly 15 to 25 km/h during the morning then tending southerly 25 to 35 km/h during the evening.",
+      "issued": "2026-12-26T05:20:00Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -53,26 +53,26 @@
       "level": "watch",
       "hazard": "storm",
       "title": "For latest warnings go to www.bom.gov.au, subscribe to RSS feeds, call 1300 659 210* or listen for warnings on relevant TV and radio broadca",
-      "text": "Partly cloudy. Medium chance of showers, most likely in the afternoon. The chance of a thunderstorm in the afternoon. Light winds becoming north to northwesterly 15 to 25 km/h during the morning then becoming light during the evening.",
-      "issued": "2026-12-26T00:39:13Z",
+      "text": "Mostly sunny morning. Medium chance of showers, most likely in the afternoon. The chance of a thunderstorm in the afternoon. Light winds becoming north to northwesterly 15 to 25 km/h during the morning then becoming light during the evening.",
+      "issued": "2026-12-26T05:30:00Z",
       "source": "Bureau of Meteorology"
     },
     {
       "id": "IDD10200",
       "level": "watch",
-      "hazard": "other",
+      "hazard": "storm",
       "title": "For latest warnings go to www.bom.gov.au, subscribe to RSS feeds, call 1300 659 210* or listen for warnings on relevant TV and radio broadca",
-      "text": "For latest warnings go to www.bom.gov.au, subscribe to RSS feeds, call 1300 659 210* or listen for warnings on relevant TV and radio broadcasts.",
-      "issued": "2026-12-26T00:39:09Z",
+      "text": "Mostly sunny morning. Medium chance of showers in the afternoon and evening. The chance of a thunderstorm in the afternoon and evening. Light winds.",
+      "issued": "2026-12-26T05:30:00Z",
       "source": "Bureau of Meteorology"
     },
     {
       "id": "IDD10201",
       "level": "watch",
-      "hazard": "storm",
+      "hazard": "other",
       "title": "For latest warnings go to www.bom.gov.au, subscribe to RSS feeds, call 1300 659 210* or listen for warnings on relevant TV and radio broadca",
-      "text": "Sunny. Winds northerly 15 to 20 km/h shifting southwesterly 15 to 25 km/h during the morning then tending southerly 20 to 30 km/h during the evening.",
-      "issued": "2026-12-25T22:52:44Z",
+      "text": "For latest warnings go to www.bom.gov.au, subscribe to RSS feeds, call 1300 659 210* or listen for warnings on relevant TV and radio broadcasts.",
+      "issued": "2026-12-26T05:30:00Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -81,7 +81,7 @@
       "hazard": "storm",
       "title": "For latest warnings go to www.bom.gov.au, subscribe to RSS feeds, call 1300 659 210* or listen for warnings on relevant TV and radio broadca",
       "text": "Mostly sunny morning. Medium chance of showers, most likely in the afternoon and evening. The chance of a thunderstorm in the afternoon and evening. Light winds.",
-      "issued": "2026-12-26T00:39:03Z",
+      "issued": "2026-12-26T05:30:00Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -90,7 +90,7 @@
       "hazard": "other",
       "title": "For latest warnings go to www.bom.gov.au, subscribe to RSS feeds, call 1300 659 210* or listen for warnings on relevant TV and radio broadca",
       "text": "For latest warnings go to www.bom.gov.au, subscribe to RSS feeds, call 1300 659 210* or listen for warnings on relevant TV and radio broadcasts.",
-      "issued": "2026-12-25T22:53:13Z",
+      "issued": "2026-12-26T05:30:00Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -99,7 +99,7 @@
       "hazard": "storm",
       "title": "For latest warnings go to www.bom.gov.au, subscribe to RSS feeds, call 1300 659 210* or listen for warnings on relevant TV and radio broadca",
       "text": "Mostly sunny morning. Slight chance of a shower in the afternoon and evening. The chance of a thunderstorm in the late afternoon and evening. Light winds becoming westerly 15 to 20 km/h in the early afternoon then becoming light in the late afternoon.",
-      "issued": "2026-12-26T00:38:58Z",
+      "issued": "2026-12-26T05:30:00Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -107,8 +107,8 @@
       "level": "watch",
       "hazard": "storm",
       "title": "For latest warnings go to www.bom.gov.au, subscribe to RSS feeds, call 1300 659 210* or listen for warnings on relevant TV and radio broadca",
-      "text": "Partly cloudy. Medium chance of showers, most likely in the afternoon and evening. The chance of a thunderstorm in the afternoon and evening. Light winds becoming northwesterly 15 to 20 km/h in the late afternoon then becoming light in the evening.",
-      "issued": "2026-12-26T00:38:53Z",
+      "text": "Mostly sunny morning. Slight chance of a shower in the afternoon and evening. The chance of a thunderstorm in the late afternoon and evening. Light winds becoming northerly 15 to 20 km/h in the middle of the day then tending northwesterly in the evening.",
+      "issued": "2026-12-26T05:30:00Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -116,8 +116,8 @@
       "level": "watch",
       "hazard": "storm",
       "title": "For latest warnings go to www.bom.gov.au, subscribe to RSS feeds, call 1300 659 210* or listen for warnings on relevant TV and radio broadca",
-      "text": "Partly cloudy. Medium chance of showers, most likely later in the day. The chance of a thunderstorm. Light winds becoming westerly 15 to 20 km/h during the morning.",
-      "issued": "2026-12-26T00:38:49Z",
+      "text": "Partly cloudy. Medium chance of showers, most likely in the afternoon and evening. The chance of a thunderstorm in the afternoon and evening. Light winds becoming westerly 15 to 20 km/h during the day then becoming light during the afternoon.",
+      "issued": "2026-12-26T05:30:00Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -125,8 +125,26 @@
       "level": "watch",
       "hazard": "storm",
       "title": "For latest warnings go to www.bom.gov.au, subscribe to RSS feeds, call 1300 659 210* or listen for warnings on relevant TV and radio broadca",
-      "text": "Partly cloudy. High chance of showers, most likely in the morning and afternoon. The chance of a thunderstorm in the afternoon and evening. Light winds becoming northwest to southwesterly 15 to 20 km/h in the middle of the day then becoming light in the early afternoon.",
-      "issued": "2026-12-26T00:38:44Z",
+      "text": "Partly cloudy. Medium chance of showers, most likely in the afternoon and evening. The chance of a thunderstorm in the afternoon and evening. Light winds becoming south to southeasterly 15 to 20 km/h in the middle of the day then becoming light in the late afternoon.",
+      "issued": "2026-12-26T05:30:00Z",
+      "source": "Bureau of Meteorology"
+    },
+    {
+      "id": "IDD21013.amoc",
+      "level": "watch",
+      "hazard": "heat",
+      "title": "Severe Heatwave Warning for the Daly, Tiwi, Arnhem, Carpentaria and Gregory Districts.",
+      "text": "Severe Heatwave Warning for the Daly, Tiwi, Arnhem, Carpentaria and Gregory Districts.",
+      "issued": "2026-12-26T03:32:21Z",
+      "source": "Bureau of Meteorology"
+    },
+    {
+      "id": "IDD21013.product",
+      "level": "watch",
+      "hazard": "heat",
+      "title": "Heatwave warning",
+      "text": "iVBORw0KGgoAAAANSUhEUgAAAqgAAAPBCAIAAAC9Vs8tAAAACXBIWXMAAAsTAAALEwEAmpwYAAAgAElEQVR4AezdBZhV1doH8EMLKHa3ol68dl2xRa9eO75rY3deu7u7FezOq9dEQQxQERMxsQXEQmwQJb8fLt0cz5kZzgwzw5mZ9zw+4z5rr/zvw/6/td6V+8c//pGLTyAQCAQCgUAgEAg0AQSWX375ZpY5ceLEJrDYWGIgEAgEAoFAQ0Vgo402mnHGGe++++6GuoCymXczH5MJ4i+bJxITCQQCgUAgEAgE6hABvN+8DruPrgOBQ...",
+      "issued": "2026-12-26T03:32:21Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -135,16 +153,16 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-25T17:00:00Z",
+      "issued": "2026-12-26T05:33:07Z",
       "source": "Bureau of Meteorology"
     },
     {
       "id": "IDD10111",
       "level": "advice",
       "hazard": "storm",
-      "title": "A trough lies through the Top End with a low developing in the Gulf of Carpentaria. This low will move east, and is forecast to cross the Ca",
-      "text": "A slight to medium chance of showers and thunderstorms over the Top End and far northern Gregory District, increasing to a high chance over the far northwest Top End. Sunny elsewhere. Possible heavy rainfall with showers and thunderstorms over the northwest Top End. Very hot between Renner Springs and Katherine....",
-      "issued": "2026-12-25T17:00:00Z",
+      "title": "A trough near the northwest Top End and another trough over the Gregory District are maintaining a humid west to northwesterly flow over the",
+      "text": "A slight to medium chance showers and thunderstorms north of Elliott. The slight chance of a thunderstorm in the southwest Lasseter District. Sunny elsewhere. Very hot south of Katherine. Light to moderate north to northwesterly winds, ahead of a southwesterly change in the Lasseter District and extending through...",
+      "issued": "2026-12-26T05:33:07Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -153,7 +171,7 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-26T00:37:52Z",
+      "issued": "2026-12-26T05:00:00Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -162,7 +180,7 @@
       "hazard": "other",
       "title": "A trough will persist over Beagle Bonaparte coastal waters for the next few days. Another trough south of the Top End extends into the Gulf ",
       "text": "A trough will persist over Beagle Bonaparte coastal waters for the next few days. Another trough south of the Top End extends into the Gulf of Carpentaria, but will drift southwards from Monday.",
-      "issued": "2026-12-26T00:37:52Z",
+      "issued": "2026-12-26T05:00:00Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -171,7 +189,7 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-26T00:39:18Z",
+      "issued": "2026-12-26T05:20:00Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -180,7 +198,7 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-25T22:52:30Z",
+      "issued": "2026-12-26T05:20:00Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -189,7 +207,7 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-26T00:39:23Z",
+      "issued": "2026-12-26T05:20:00Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -198,7 +216,7 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-26T00:39:28Z",
+      "issued": "2026-12-26T05:20:00Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -207,7 +225,7 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-25T22:52:59Z",
+      "issued": "2026-12-26T05:20:00Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -216,16 +234,16 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-26T00:38:19Z",
+      "issued": "2026-12-26T05:20:00Z",
       "source": "Bureau of Meteorology"
     },
     {
       "id": "IDD10198",
       "level": "advice",
       "hazard": "storm",
-      "title": "Partly cloudy. High chance of showers, becoming less likely in the evening. A thunderstorm likely. Light winds becoming northwesterly 15 to ",
-      "text": "Partly cloudy. Medium chance of showers, most likely in the morning and afternoon. The chance of a thunderstorm in the afternoon and evening. Light winds becoming north to northwesterly 15 to 20 km/h in the early afternoon then becoming light in the late afternoon.",
-      "issued": "2026-12-26T00:38:19Z",
+      "title": "Partly cloudy. High chance of showers, becoming less likely later this evening. A thunderstorm likely. Winds northwesterly 15 to 20 km/h bec",
+      "text": "Partly cloudy. Medium chance of showers, most likely in the afternoon and evening. The chance of a thunderstorm in the afternoon and evening. Light winds becoming westerly 15 to 20 km/h during the day then becoming light during the afternoon.",
+      "issued": "2026-12-26T05:20:00Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -234,7 +252,7 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-26T00:39:13Z",
+      "issued": "2026-12-26T05:30:00Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -243,7 +261,7 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-26T00:39:09Z",
+      "issued": "2026-12-26T05:30:00Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -252,7 +270,7 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-25T22:52:44Z",
+      "issued": "2026-12-26T05:30:00Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -261,7 +279,7 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-26T00:39:03Z",
+      "issued": "2026-12-26T05:30:00Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -270,7 +288,7 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-25T22:53:13Z",
+      "issued": "2026-12-26T05:30:00Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -279,7 +297,7 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-26T00:38:58Z",
+      "issued": "2026-12-26T05:30:00Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -288,7 +306,7 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-26T00:38:53Z",
+      "issued": "2026-12-26T05:30:00Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -297,7 +315,7 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-26T00:38:49Z",
+      "issued": "2026-12-26T05:30:00Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -306,16 +324,16 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-26T00:37:48Z",
+      "issued": "2026-12-26T05:10:00Z",
       "source": "Bureau of Meteorology"
     },
     {
       "id": "IDD10207",
       "level": "advice",
       "hazard": "storm",
-      "title": "Showers. Storm developing.",
+      "title": "Shower or two. Storm.",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-26T00:37:48Z",
+      "issued": "2026-12-26T05:10:00Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -324,16 +342,16 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-26T00:39:46Z",
+      "issued": "2026-12-26T05:30:00Z",
       "source": "Bureau of Meteorology"
     },
     {
       "id": "IDD10208",
       "level": "advice",
       "hazard": "storm",
-      "title": "Cloudy. High chance of showers. The chance of a thunderstorm. Winds northwesterly 15 to 20 km/h becoming light in the evening.",
-      "text": "Partly cloudy. High chance of showers, most likely in the morning and afternoon. The chance of a thunderstorm in the afternoon and evening. Light winds becoming northwest to southwesterly 15 to 20 km/h in the middle of the day then becoming light in the early afternoon.",
-      "issued": "2026-12-26T00:39:46Z",
+      "title": "Partly cloudy. High chance of showers. The chance of a thunderstorm. Winds northwesterly 15 to 20 km/h becoming light in the evening.",
+      "text": "Partly cloudy. Medium chance of showers, most likely in the afternoon and evening. The chance of a thunderstorm in the afternoon and evening. Light winds becoming south to southeasterly 15 to 20 km/h in the middle of the day then becoming light in the late afternoon.",
+      "issued": "2026-12-26T05:30:00Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -342,7 +360,7 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-26T00:38:44Z",
+      "issued": "2026-12-26T05:30:00Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -351,16 +369,16 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-25T20:00:00Z",
+      "issued": "2026-12-26T06:30:00Z",
       "source": "Bureau of Meteorology"
     },
     {
       "id": "IDD10721",
       "level": "advice",
       "hazard": "storm",
-      "title": "A slight to medium chance of showers and thunderstorms over the Top End and far northern Gregory District, increasing to a high chance over ",
-      "text": "A slight to medium chance of showers and thunderstorms over the Top End and far northern Gregory District, increasing to a high chance over the far northwest Top End. Sunny elsewhere. Possible heavy rainfall with showers and thunderstorms over the northwest Top End. Very hot between Renner Springs and Katherine....",
-      "issued": "2026-12-25T20:00:00Z",
+      "title": "A slight to medium chance showers and thunderstorms over the Top End, increasing to a high chance over the Tiwi Islands. Sunny south of the ",
+      "text": "A slight to medium chance showers and thunderstorms over the Top End, increasing to a high chance over the Tiwi Islands. Sunny south of the Top End. Very hot between Katherine and Barrow Creek. Light to moderate southeast to northeasterly winds, tending light and variable north of Daly Waters.",
+      "issued": "2026-12-26T06:30:00Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -369,7 +387,7 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-25T19:30:00Z",
+      "issued": "2026-12-26T06:30:00Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -378,7 +396,7 @@
       "hazard": "fire",
       "title": "F",
       "text": "Note: On occasion Fire Danger Ratings may not adhere to FBI thresholds above due to agency discretion in setting FDRs.",
-      "issued": "2026-12-25T19:30:00Z",
+      "issued": "2026-12-26T06:30:00Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -387,7 +405,7 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-26T00:38:09Z",
+      "issued": "2026-12-26T05:00:00Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -396,7 +414,7 @@
       "hazard": "other",
       "title": "A trough will persist over Beagle Bonaparte coastal waters for the next few days. Another trough south of the Top End extends into the Gulf ",
       "text": "A trough will persist over Beagle Bonaparte coastal waters for the next few days. Another trough south of the Top End extends into the Gulf of Carpentaria, but will drift southwards from Monday.",
-      "issued": "2026-12-26T00:38:09Z",
+      "issued": "2026-12-26T05:00:00Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -405,7 +423,7 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-26T00:38:21Z",
+      "issued": "2026-12-26T05:00:00Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -414,7 +432,7 @@
       "hazard": "other",
       "title": "A trough will persist over Beagle Bonaparte coastal waters for the next few days. Another trough south of the Top End extends into the Gulf ",
       "text": "A trough will persist over Beagle Bonaparte coastal waters for the next few days. Another trough south of the Top End extends into the Gulf of Carpentaria, but will drift southwards from Monday.",
-      "issued": "2026-12-26T00:38:21Z",
+      "issued": "2026-12-26T05:00:00Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -423,7 +441,7 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-26T00:38:30Z",
+      "issued": "2026-12-26T05:00:00Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -432,7 +450,7 @@
       "hazard": "other",
       "title": "A trough will persist over Beagle Bonaparte coastal waters for the next few days. Another trough south of the Top End extends into the Gulf ",
       "text": "A trough will persist over Beagle Bonaparte coastal waters for the next few days. Another trough south of the Top End extends into the Gulf of Carpentaria, but will drift southwards from Monday.",
-      "issued": "2026-12-26T00:38:30Z",
+      "issued": "2026-12-26T05:00:00Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -441,7 +459,7 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-26T00:38:25Z",
+      "issued": "2026-12-26T05:00:00Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -450,7 +468,7 @@
       "hazard": "other",
       "title": "A trough will persist over Beagle Bonaparte coastal waters for the next few days. Another trough south of the Top End extends into the Gulf ",
       "text": "A trough will persist over Beagle Bonaparte coastal waters for the next few days. Another trough south of the Top End extends into the Gulf of Carpentaria, but will drift southwards from Monday.",
-      "issued": "2026-12-26T00:38:25Z",
+      "issued": "2026-12-26T05:00:00Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -459,7 +477,7 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-26T00:38:35Z",
+      "issued": "2026-12-26T05:00:00Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -468,7 +486,7 @@
       "hazard": "other",
       "title": "A trough will persist over Beagle Bonaparte coastal waters for the next few days. Another trough south of the Top End extends into the Gulf ",
       "text": "A trough will persist over Beagle Bonaparte coastal waters for the next few days. Another trough south of the Top End extends into the Gulf of Carpentaria, but will drift southwards from Monday.",
-      "issued": "2026-12-26T00:38:35Z",
+      "issued": "2026-12-26T05:00:00Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -477,7 +495,7 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-26T00:38:39Z",
+      "issued": "2026-12-26T05:00:00Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -486,7 +504,7 @@
       "hazard": "other",
       "title": "A trough will persist over Beagle Bonaparte coastal waters for the next few days. Another trough south of the Top End extends into the Gulf ",
       "text": "A trough will persist over Beagle Bonaparte coastal waters for the next few days. Another trough south of the Top End extends into the Gulf of Carpentaria, but will drift southwards from Monday.",
-      "issued": "2026-12-26T00:38:39Z",
+      "issued": "2026-12-26T05:00:00Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -495,7 +513,7 @@
       "hazard": "other",
       "title": "F",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-26T00:38:15Z",
+      "issued": "2026-12-26T05:00:00Z",
       "source": "Bureau of Meteorology"
     },
     {
@@ -504,7 +522,16 @@
       "hazard": "other",
       "title": "A trough will persist over Beagle Bonaparte coastal waters for the next few days. Another trough south of the Top End extends into the Gulf ",
       "text": "A trough will persist over Beagle Bonaparte coastal waters for the next few days. Another trough south of the Top End extends into the Gulf of Carpentaria, but will drift southwards from Monday.",
-      "issued": "2026-12-26T00:38:15Z",
+      "issued": "2026-12-26T05:00:00Z",
+      "source": "Bureau of Meteorology"
+    },
+    {
+      "id": "IDD21013.cap",
+      "level": "advice",
+      "hazard": "heat",
+      "title": "IDD21013.cap",
+      "text": "Maximum temperatures in the mid thirties to mid forties, and minimum temperatures in the mid twenties. Severe heatwave conditions are developing over the Tiwi Islands during the weekend, and are expected to expand and intensify to extreme in parts of northern NT early next week.",
+      "issued": "",
       "source": "Bureau of Meteorology"
     },
     {
@@ -513,7 +540,7 @@
       "hazard": "other",
       "title": "O",
       "text": "http://www.bom.gov.au/other/disclaimer.shtml",
-      "issued": "2026-12-26T01:41:02+00:00",
+      "issued": "2026-12-26T07:51:02+00:00",
       "source": "Bureau of Meteorology"
     }
   ]
